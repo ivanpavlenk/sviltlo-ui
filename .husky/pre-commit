@@ -1,0 +1,5 @@
+npm run format
+npm run lint:fix
+git add -u -- src
+npm run typecheck
+npm test

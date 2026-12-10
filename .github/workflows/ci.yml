@@ -1,0 +1,46 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Backend contract
+        uses: actions/checkout@v4
+        with:
+          repository: ivanpavlenk/svitlo-odesa-api
+          path: svitlo-odesa-api
+          sparse-checkout: packages/svitlo-api-contract
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - name: Generate the API client from the published contract
+        run: npm run api:generate
+        env:
+          API_CONTRACT_PATH: svitlo-odesa-api/packages/svitlo-api-contract/openapi.json
+
+      - name: Generated client matches the contract
+        run: git diff --exit-code -- src/shared/api/contract/generated
+
+      - name: Format
+        run: npm run format:check
+
+      - name: Lint
+        run: npm run lint
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Unit tests
+        run: npm test
