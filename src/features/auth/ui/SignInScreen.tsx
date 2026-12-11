@@ -102,12 +102,10 @@ function GoogleSignInButton({ clientId }: { clientId: string }) {
     language: 'uk',
   });
 
-  useEffect(() => {
-    if (response?.type === 'error') {
-      setError('Не вдалося увійти через Google');
-      return;
-    }
+  const googleError =
+    response?.type === 'error' ? 'Не вдалося увійти через Google' : null;
 
+  useEffect(() => {
     if (response?.type !== 'success') {
       return;
     }
@@ -149,7 +147,9 @@ function GoogleSignInButton({ clientId }: { clientId: string }) {
           {pending ? 'Входимо…' : 'Увійти через Google'}
         </Text>
       </Pressable>
-      {error ? <Text style={styles.error}>{error}</Text> : null}
+      {googleError || error ? (
+        <Text style={styles.error}>{googleError ?? error}</Text>
+      ) : null}
     </>
   );
 }
