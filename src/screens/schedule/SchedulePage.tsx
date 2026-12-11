@@ -8,8 +8,8 @@ import {
   addDays,
   formatDayLabel,
   formatUpdatedAt,
-} from '@/shared/lib/time-formatter';
-import { useKyivClock } from '@/shared/lib/use-kyiv-clock';
+} from '@/shared/lib/time/time-formatter';
+import { useKyivClock } from '@/shared/lib/time/use-kyiv-clock';
 import { QueryView, Screen } from '@/shared/ui/Screen';
 import { SegmentTabs } from '@/shared/ui/segment-tabs';
 import { ScreenTitle } from '@/shared/ui/screen-title';

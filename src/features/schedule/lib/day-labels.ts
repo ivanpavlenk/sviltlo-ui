@@ -1,4 +1,4 @@
-import { toMinutes } from '@/shared/lib/time-formatter';
+import { toMinutes } from '@/shared/lib/time/time-formatter';
 import type { OutageInterval } from '@/entities/schedule';
 
 const DAY_MINUTES = 24 * 60;

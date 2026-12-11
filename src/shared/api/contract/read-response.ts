@@ -1,10 +1,12 @@
 import type { ZodType } from 'zod';
 
 export class ApiContractError extends Error {
+  readonly issues: unknown;
+
   constructor(call: string, issues: unknown) {
     super(`Контракт ${call} не збігається з відповіддю сервера`);
     this.name = 'ApiContractError';
-    console.error(this.message, issues);
+    this.issues = issues;
   }
 }
 
@@ -19,5 +21,7 @@ export function readResponse<T>(
     return result.data;
   }
 
-  throw new ApiContractError(call, result.error.issues);
+  const error = new ApiContractError(call, result.error.issues);
+  console.error(error.message, error.issues);
+  throw error;
 }

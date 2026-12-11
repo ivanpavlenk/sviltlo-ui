@@ -1,7 +1,6 @@
 import { useQuery } from '@tanstack/react-query';
-
-import { queryKeys } from '@/shared/lib/query-keys';
 import { getQueueSchedule, getSchedules } from '@/entities/schedule';
+import { queryKeys } from '@/shared/lib/query/query-client';
 
 export function useScheduleRange(from: string, to: string) {
   return useQuery({

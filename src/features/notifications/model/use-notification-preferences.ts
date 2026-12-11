@@ -5,8 +5,7 @@ import { useAuth } from '@/features/auth/model/auth-store';
 import { useQueue } from '@/features/queue/model/queue-store';
 import { deactivateStoredDevice, registerPushDevice } from '@/entities/device';
 import { toApiError } from '@/shared/api';
-import { queryKeys } from '@/shared/lib/query-keys';
-import { readStorage, writeStorage } from '@/shared/lib/storage';
+import { readStorage, writeStorage } from '@/shared/lib/expo-storage/storage';
 import {
   getNotificationSettings,
   saveNotificationSettings,
@@ -18,6 +17,7 @@ import {
   toSettings,
   type AlertPreferences,
 } from './preferences';
+import { queryKeys } from '@/shared/lib/query/query-client';
 
 const ALERTS_KEY = 'svitlo.alerts';
 

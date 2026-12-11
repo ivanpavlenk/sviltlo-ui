@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { readStorage, writeStorage } from '@/shared/lib/storage';
+import { readStorage, writeStorage } from '@/shared/lib/expo-storage/storage';
 import { isQueue, type QueueId } from './queues';
 
 const QUEUE_KEY = 'svitlo.queue';

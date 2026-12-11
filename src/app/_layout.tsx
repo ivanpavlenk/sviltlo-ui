@@ -17,7 +17,7 @@ import { initializeAuth } from '@/features/auth/model/auth-store';
 import { AuthGate } from '@/features/auth/ui/AuthGate';
 import { initializeQueue } from '@/features/queue/model/queue-store';
 import { UserQueueSync } from '@/features/queue/ui/UserQueueSync';
-import { queryClient } from '@/shared/lib/query-client';
+import { queryClient } from '@/shared/lib/query/query-client';
 import { theme } from '@/shared/theme';
 
 SplashScreen.preventAutoHideAsync().catch(() => undefined);

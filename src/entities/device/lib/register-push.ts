@@ -1,7 +1,11 @@
 import { Platform } from 'react-native';
 import Constants from 'expo-constants';
 
-import { deleteStorage, readStorage, writeStorage } from '@/shared/lib/storage';
+import {
+  deleteStorage,
+  readStorage,
+  writeStorage,
+} from '@/shared/lib/expo-storage/storage';
 
 import { deactivateDevice, registerDevice } from '../api';
 

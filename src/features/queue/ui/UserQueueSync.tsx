@@ -3,10 +3,9 @@ import { useQuery } from '@tanstack/react-query';
 
 import { getNotificationSettings } from '@/entities/subscription';
 import { useAuth } from '@/features/auth/model/auth-store';
-import { queryKeys } from '@/shared/lib/query-keys';
-
 import { useQueue } from '../model/queue-store';
 import { isQueue } from '../model/queues';
+import { queryKeys } from '@/shared/lib/query/query-client';
 
 export function UserQueueSync() {
   const user = useAuth((state) => state.user);

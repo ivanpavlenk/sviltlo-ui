@@ -43,3 +43,7 @@ yarn-error.*
 
 # husky
 .husky/_
+
+# editor and local agent config
+.idea/
+.claude/

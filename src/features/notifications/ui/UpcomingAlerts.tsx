@@ -1,7 +1,10 @@
 import { StyleSheet, Text, View } from 'react-native';
 
 import { Card } from '@/shared/ui/primitives';
-import { formatDayLabel, formatDuration } from '@/shared/lib/time-formatter';
+import {
+  formatDayLabel,
+  formatDuration,
+} from '@/shared/lib/time/time-formatter';
 import { font, theme } from '@/shared/theme';
 
 type AlertCard = {

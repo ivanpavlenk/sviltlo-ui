@@ -9,8 +9,8 @@ import {
   upcomingOutages,
 } from '@/features/schedule/lib/power';
 import { ScreenTitle } from '@/shared/ui/screen-title';
-import { addDays } from '@/shared/lib/time-formatter';
-import { useKyivClock } from '@/shared/lib/use-kyiv-clock';
+import { addDays } from '@/shared/lib/time/time-formatter';
+import { useKyivClock } from '@/shared/lib/time/use-kyiv-clock';
 
 export function NotificationsPage() {
   const queue = useQueue((state) => state.queue);

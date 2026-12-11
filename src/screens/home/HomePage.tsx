@@ -13,10 +13,11 @@ import {
   describeStatus,
   schedulesForQueue,
 } from '@/features/schedule/lib/power';
-import { HomeHeader } from './HomeHeader';
-import { addDays, formatDayLabel } from '@/shared/lib/time-formatter';
-import { useKyivClock } from '@/shared/lib/use-kyiv-clock';
+import { addDays, formatDayLabel } from '@/shared/lib/time/time-formatter';
+import { useKyivClock } from '@/shared/lib/time/use-kyiv-clock';
 import { font, theme } from '@/shared/theme';
+
+import { HomeHeader } from './HomeHeader';
 
 export function HomePage() {
   const queue = useQueue((state) => state.queue);

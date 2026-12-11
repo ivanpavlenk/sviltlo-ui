@@ -5,7 +5,7 @@ import {
   formatDuration,
   toMinutes,
   type KyivClock,
-} from '@/shared/lib/time-formatter';
+} from '@/shared/lib/time/time-formatter';
 
 export type PowerState = 'on' | 'off' | 'partial' | 'unknown';
 

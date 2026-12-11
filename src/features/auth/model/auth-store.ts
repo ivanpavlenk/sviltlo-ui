@@ -8,7 +8,7 @@ import {
 } from '@/shared/api';
 import { refreshAccessToken } from '@/shared/api/refresh';
 import { subscribeToSessionCleared } from '@/shared/api/session';
-import { queryClient } from '@/shared/lib/query-client';
+import { queryClient } from '@/shared/lib/query/query-client';
 import {
   getMe,
   loginWithGoogle,

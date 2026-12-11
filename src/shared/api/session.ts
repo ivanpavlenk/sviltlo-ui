@@ -1,4 +1,8 @@
-import { deleteStorage, readStorage, writeStorage } from '@/shared/lib/storage';
+import {
+  deleteStorage,
+  readStorage,
+  writeStorage,
+} from '@/shared/lib/expo-storage/storage';
 
 const ACCESS_KEY = 'svitlo.accessToken';
 const REFRESH_KEY = 'svitlo.refreshToken';

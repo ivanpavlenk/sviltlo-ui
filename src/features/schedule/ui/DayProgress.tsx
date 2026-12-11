@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 
 import { Card, Icon } from '@/shared/ui/primitives';
-import { toMinutes, type KyivClock } from '@/shared/lib/time-formatter';
+import { toMinutes, type KyivClock } from '@/shared/lib/time/time-formatter';
 import { font, theme } from '@/shared/theme';
 import type { Schedule } from '@/entities/schedule';
 
